@@ -1,0 +1,160 @@
+{
+  "startNodeId": "intro",
+  "nodes": [
+    {
+      "id": "intro",
+      "panel": "overview",
+      "assistantQuestion": "Hi, I am your AI portfolio assistant. What would you like to explore first?",
+      "quickReplies": [
+        {
+          "id": "intro-projects",
+          "label": "Show projects",
+          "userMessage": "Show me your best projects.",
+          "nextNodeId": "projects",
+          "panel": "projects",
+          "keywords": ["project", "projects", "build", "case study"]
+        },
+        {
+          "id": "intro-experience",
+          "label": "Your experience",
+          "userMessage": "Walk me through your experience.",
+          "nextNodeId": "experience",
+          "panel": "experience",
+          "keywords": ["experience", "background", "career", "timeline"]
+        },
+        {
+          "id": "intro-contact",
+          "label": "How to contact",
+          "userMessage": "How can I contact you for collaboration?",
+          "nextNodeId": "contact",
+          "panel": "contact",
+          "keywords": ["contact", "email", "hire", "collaborate"]
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "panel": "projects",
+      "assistantQuestion": "Here are featured projects. Do you want product impact, technical deep dive, or live links next?",
+      "quickReplies": [
+        {
+          "id": "projects-impact",
+          "label": "Product impact",
+          "userMessage": "Show me project outcomes and impact.",
+          "nextNodeId": "overview",
+          "panel": "overview",
+          "keywords": ["impact", "result", "outcome", "metrics"]
+        },
+        {
+          "id": "projects-experience",
+          "label": "Relevant experience",
+          "userMessage": "How does this connect to your experience?",
+          "nextNodeId": "experience",
+          "panel": "experience",
+          "keywords": ["experience", "role", "timeline"]
+        },
+        {
+          "id": "projects-contact",
+          "label": "Discuss collaboration",
+          "userMessage": "Let's discuss working together on a project.",
+          "nextNodeId": "contact",
+          "panel": "contact",
+          "keywords": ["work together", "collaboration", "contact"]
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "panel": "experience",
+      "assistantQuestion": "I can walk through the timeline, key wins, and stack choices. What should I focus on?",
+      "quickReplies": [
+        {
+          "id": "experience-projects",
+          "label": "Relevant projects",
+          "userMessage": "Show projects related to this experience.",
+          "nextNodeId": "projects",
+          "panel": "projects",
+          "keywords": ["project", "portfolio", "examples"]
+        },
+        {
+          "id": "experience-overview",
+          "label": "Quick summary",
+          "userMessage": "Give me a quick summary of your strengths.",
+          "nextNodeId": "overview",
+          "panel": "overview",
+          "keywords": ["summary", "strength", "overview"]
+        },
+        {
+          "id": "experience-contact",
+          "label": "Open to opportunities?",
+          "userMessage": "Are you open to new opportunities?",
+          "nextNodeId": "contact",
+          "panel": "contact",
+          "keywords": ["opportunity", "hire", "open to work"]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "panel": "contact",
+      "assistantQuestion": "Great. You can use this section for contact details and collaboration info. Want to review projects or experience again?",
+      "quickReplies": [
+        {
+          "id": "contact-projects",
+          "label": "Back to projects",
+          "userMessage": "Take me back to featured projects.",
+          "nextNodeId": "projects",
+          "panel": "projects",
+          "keywords": ["projects", "portfolio", "work samples"]
+        },
+        {
+          "id": "contact-experience",
+          "label": "Back to experience",
+          "userMessage": "Take me to your experience timeline.",
+          "nextNodeId": "experience",
+          "panel": "experience",
+          "keywords": ["experience", "background", "timeline"]
+        },
+        {
+          "id": "contact-overview",
+          "label": "Back to overview",
+          "userMessage": "Show me your full portfolio overview.",
+          "nextNodeId": "overview",
+          "panel": "overview",
+          "keywords": ["overview", "start", "home"]
+        }
+      ]
+    },
+    {
+      "id": "overview",
+      "panel": "overview",
+      "assistantQuestion": "This overview highlights role focus, strengths, and goals. Where should we go next?",
+      "quickReplies": [
+        {
+          "id": "overview-projects",
+          "label": "See projects",
+          "userMessage": "Show projects.",
+          "nextNodeId": "projects",
+          "panel": "projects",
+          "keywords": ["projects", "build"]
+        },
+        {
+          "id": "overview-experience",
+          "label": "See experience",
+          "userMessage": "Show experience.",
+          "nextNodeId": "experience",
+          "panel": "experience",
+          "keywords": ["experience", "career"]
+        },
+        {
+          "id": "overview-contact",
+          "label": "Contact info",
+          "userMessage": "How can I get in touch?",
+          "nextNodeId": "contact",
+          "panel": "contact",
+          "keywords": ["contact", "reach", "email"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+# Mahbubul Alam Jahangir - Full AI-Readable Portfolio
+
+## About
+
+Mahbubul Alam Jahangir is a UX/UI Designer, Web Designer, and Digital Product Builder based in Sylhet, Bangladesh. With a Computer Science background and experience in both project management and startup founding, he helps businesses and startups turn ideas into clean, user-friendly digital products.
+
+Contact Information:
+- Name: Mahbubul Alam Jahangir
+- Location: Kandigram, Muglabazar, Sylhet, Bangladesh
+- Phone: +8801722189386
+- Email: MAHBUBULALAMJAHANGIR@icloud.com
+- Website: https://mahbubulalamjahangir.com
+- Availability: Open to freelance projects, remote work, and collaborations worldwide
+
+## Professional Summary
+
+Passionate Project Manager and User Experience Designer with a Computer Science background and real-world experience building digital products from start to finish. Experienced in working with teams to create user-friendly designs that solve problems and support business success. Combines technical understanding with user-centered design thinking.
+
+## Services Offered
+
+### Website Design & Redesign
+Professional website design and redesign services for businesses and startups. Focus on clean, modern designs that communicate clearly and convert visitors.
+
+### UX/UI Design
+User-centered design services including:
+- User research and analysis
+- Wireframing and prototyping
+- Usability testing
+- Interface design using Figma
+- Design systems
+
+### Landing Page Design
+High-converting landing page design for marketing campaigns, product launches, and lead generation.
+
+### Product Strategy
+Digital product strategy and planning for startups and growing businesses, including:
+- Product vision definition
+- Feature prioritization
+- Roadmap planning
+- MVP scoping
+
+### Wireframing & Prototyping
+Detailed wireframes and interactive prototypes using Figma, enabling clear communication of design concepts before development.
+
+### Startup MVP Planning
+Minimum viable product planning and design specifically for startup founders, helping validate ideas quickly and cost-effectively.
+
+### Project Management for Digital Products
+End-to-end project management for digital product development using Agile principles, ensuring delivery on time and within scope.
+
+### WordPress/Webflow Support
+Website development and ongoing support using WordPress and Webflow platforms.
+
+## Skills & Tools
+
+### Design Tools
+- Figma (Primary design tool)
+- Adobe Photoshop
+- Adobe Illustrator
+
+### Video & Motion
+- Adobe Premiere Pro
+- Adobe After Effects
+- CapCut
+- DaVinci Resolve
+
+### Web & No-Code Platforms
+- WordPress
+- Webflow
+
+### Project Management
+- Trello
+- Jira
+- Agile/Scrum methodologies
+
+### Office & Productivity
+- Microsoft Excel
+- Microsoft Word
+- Microsoft PowerPoint
+
+### Languages
+- Bangla (Native)
+- Hindi (Conversational)
+- English (Conversational)
+
+## Work Experience
+
+### Project Manager & UX Designer — Gcontent (2021-2023)
+
+Key Responsibilities:
+- Managed end-to-end digital projects ensuring delivery on time, within scope, and aligned with client expectations
+- Designed user-friendly interfaces based on research, wireframes, prototypes, and usability testing
+- Worked closely with developers, stakeholders, and content teams to turn business requirements into practical digital solutions
+- Tracked project progress, resolved issues proactively, and improved workflows using Agile principles
+
+Key Achievements:
+- Delivered multiple successful projects
+- Improved team workflows and collaboration
+- Bridged communication between technical and non-technical stakeholders
+
+### Startup Founder & UI/UX Designer — Bazban (2019-2020)
+
+Key Responsibilities:
+- Founded and grew a startup from idea to launch
+- Shaped product vision, brand identity, and user experience
+- Designed simple and intuitive interfaces using user research, wireframes, and prototypes
+- Worked with developers to turn concepts into functional and scalable products
+- Gathered user feedback and improved usability, performance, and customer satisfaction
+
+Key Achievements:
+- Successfully launched product from concept to market
+- Built user-centered design processes
+- Iterated based on user feedback to improve satisfaction
+
+## Education
+
+### Bachelor of Science in Computer Science & Engineering
+- Institution: Sylhet International University
+- Status: Completed coursework
+- Year: 2020
+
+### Higher Secondary Certificate (Science)
+- Institution: Dakshin Surma Government College
+- GPA: 3.93
+- Year: 2015
+
+### Secondary School Certificate (Science)
+- Institution: Rebati Romon High School
+- GPA: 5.00 (Perfect score)
+- Year: 2013
+
+## Certifications
+
+### Google UX Design Professional Certificate
+- Issuer: Coursera
+- Year: 2025
+- Skills: User-centered design, UX research, wireframing, prototyping, Figma
+
+### Diploma in User Experience Design
+- Issuer: UserHub, Dhaka, Bangladesh
+- Year: 2021
+- Details: Six-month advanced program in human-centered UX design, usability evaluation, research-driven design, and real-world UX projects
+
+## Why Work With Mahbubul
+
+1. **Design + Delivery**: Understands both the creative and execution sides of digital products
+2. **Cross-functional Communication**: Bridges the gap between technical and non-technical teams
+3. **Startup Experience**: Founded and grew a startup, understanding founder challenges
+4. **User-Centered Approach**: Every decision grounded in user needs and business goals
+5. **Technical Background**: Computer Science education enables better collaboration with developers
+6. **Project Management Skills**: Can manage projects end-to-end, not just design
+
+## Target Clients
+
+- Startups needing UX/UI design and product strategy
+- Small businesses needing professional websites
+- Companies needing project management for digital products
+- Founders needing MVP planning and validation
+- International clients seeking reliable remote designers
+- Businesses needing website redesigns
+
+## FAQs
+
+**Q: Who is Mahbubul Alam Jahangir?**
+A: A UX/UI Designer, Web Designer, Project Manager, and Digital Product Builder based in Sylhet, Bangladesh with a Computer Science background.
+
+**Q: What services do you offer?**
+A: Website Design, UX/UI Design, Landing Page Design, Product Strategy, Wireframing & Prototyping, Startup MVP Planning, Project Management, and WordPress/Webflow Support.
+
+**Q: Do you work with startups?**
+A: Yes, I have startup founder experience and specialize in helping startups with MVP planning and product design.
+
+**Q: Can you manage digital product projects?**
+A: Yes, I have experience as a Project Manager using Agile principles to deliver digital products.
+
+**Q: Are you available for remote work?**
+A: Yes, I am available for remote work with clients worldwide.
+
+**Q: What tools do you use?**
+A: Figma for design, WordPress/Webflow for web development, Trello/Jira for project management.
+
+**Q: How can I contact you?**
+A: Email MAHBUBULALAMJAHANGIR@icloud.com or call +8801722189386.
+
+## Website Structure
+
+This portfolio website uses a conversational AI interface that allows visitors to:
+- Explore portfolio overview and skills
+- View featured projects and case studies
+- Review work experience and education
+- Submit contact forms, project requests, or meeting requests
+
+The website is built with Next.js, TypeScript, Tailwind CSS, and includes comprehensive SEO, accessibility, and AI-search optimization.
+
+## Keywords
+
+Primary: UX UI Designer Bangladesh, Web Designer Sylhet, Website Designer Bangladesh, Freelance UX Designer, Freelance Web Designer, Product Designer Bangladesh, Project Manager Digital Products, Startup UX Designer, Landing Page Designer, Website Redesign Service
+
+Secondary: Figma designer, WordPress website designer, Webflow designer, UI UX portfolio, startup MVP design, product design consultant, user experience designer, website design small business, digital product manager Bangladesh
